@@ -1,4 +1,4 @@
-cat << 'EOF' > README.md
+
 # DocVision — MVP 1
 
 Modular Computer Vision document extraction engine (FR & EN).
@@ -20,4 +20,3 @@ Categories: `invoice`, `receipt`, `form`, `report` / `article`, plus `unknown`.
 
 ## Setup
 *(To be completed in Task 3 after verifying library compatibility.)*
-EOF
