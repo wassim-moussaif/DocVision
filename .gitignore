@@ -1,0 +1,29 @@
+cat << 'EOF' > .gitignore
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+
+# Data & generated outputs (keep folder structure via .gitkeep)
+data/raw/*
+!data/raw/.gitkeep
+data/outputs/*
+!data/outputs/.gitkeep
+
+# Model weights & checkpoints
+*.pt
+*.pth
+*.onnx
+*.bin
+*.safetensors
+
+# Streamlit & OS/IDE files
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+EOF
