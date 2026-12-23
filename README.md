@@ -19,4 +19,17 @@ Categories: `invoice`, `receipt`, `form`, `report` / `article`, plus `unknown`.
 - Do not commit raw PDFs, datasets, or model weights.
 
 ## Setup
-*(To be completed in Task 3 after verifying library compatibility.)*
+Use Python 3.10, 3.11, or 3.12. Python 3.13+ is not recommended for this
+starter stack because it may not have compatible Paddle or PyTorch wheels.
+
+On Windows:
+
+```powershell
+py -3.12 -m venv D:\DocVision-venv
+D:\DocVision-venv\Scripts\python.exe -m pip install --upgrade pip
+D:\DocVision-venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+The project does not need to be on the D: drive. The virtual environment in
+the example is on D: to avoid low disk space on C:. Keep at least 10-15 GB
+free during installation because PyTorch and Paddle are large packages.

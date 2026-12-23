@@ -1,0 +1,49 @@
+# ==============================================================================
+# DocVision MVP 1 — Starter requirements.txt (Task 3: Compatibility Check)
+# Supported setup: Python 3.10-3.12 (Python 3.14 is too new for NumPy 1.x wheels)
+# Do not use Python 3.13 or newer until every Paddle/PyTorch wheel is verified.
+# After verifying imports, pin exact working versions from `pip freeze`.
+# ==============================================================================
+
+# --- Core, Config & Data Validation ---
+pydantic>=2.0,<3.0
+numpy>=2.0         # NumPy 1.26.4 wheel available for Windows Python 3.10-3.12
+pandas
+pillow
+
+# --- PDF & Image Preprocessing (Track A) ---
+pymupdf                   # Digital PDF rendering & Tier 1 embedded text (import pymupdf / fitz)
+opencv-python             # Image prep, deskew, cropping (watch out for duplicates with opencv-contrib-python)
+
+# --- Deep Learning Core ---
+# Note: For a smaller CPU-only install, you can install torch/torchvision first with:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+
+# --- OCR (Track A — Tier 2 Scans / Photos, FR/EN) ---
+paddlepaddle              # Use paddlepaddle-gpu only if running on a CUDA GPU machine
+paddleocr                 # Lightweight FR/EN OCR; consider ONNX runtime for CPU speed
+onnxruntime
+
+# --- Layout Detection & Figures (Track B) ---
+doclayout-yolo
+
+# --- Table Structure & Semantics (Track B) ---
+transformers              # Pretrained LayoutLMv3 checkpoint / Table Transformer
+timm                      # Commonly required backbone dependency for Table Transformer models
+
+# --- Lightweight Page Classifier (Track A) ---
+scikit-learn              # TF-IDF + lightweight classifier
+# sentence-transformers   # Optional: uncomment only if you choose MiniLM embeddings
+
+# --- UI (Track B) ---
+streamlit
+
+# --- Synthetic Test Set Generation (Task 4 — optional on prod/demo) ---
+faker
+reportlab                 # Usually easier to install on Windows than weasyprint
+matplotlib                # Generating simple charts/figures for synthetic reports
+
+# --- Evaluation & Testing ---
+pytest
