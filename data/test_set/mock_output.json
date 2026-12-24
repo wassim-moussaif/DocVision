@@ -1,0 +1,694 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "mock_run_001",
+  "source_filename": "mixed_01_inv_fr_report_en.pdf",
+  "source_path": "data/test_set/mixed_pdfs/mixed_01_inv_fr_report_en.pdf",
+  "file_type": "pdf",
+  "total_pages": 3,
+  "status": "success",
+  "processed_at": "2026-12-24T14:00:00Z",
+  "pages": [
+    {
+      "page_number": 1,
+      "width": 1240,
+      "height": 1754,
+      "is_digital": true,
+      "image_path": "data/outputs/mock_run_001/pages/page_01.png",
+      "original_image_path": "data/outputs/mock_run_001/pages/page_01_raw.png",
+      "skew_angle_deg": 0.0,
+      "text_blocks": [
+        {
+          "block_id": "p1_b0",
+          "page_number": 1,
+          "text": "FACTURE — Lambert Durand S.A.",
+          "bbox": {
+            "x1": 120.0,
+            "y1": 110.0,
+            "x2": 1080.0,
+            "y2": 180.0
+          },
+          "reading_order": 0,
+          "source_tier": "tier1_pymupdf",
+          "confidence": 1.0,
+          "language": "fr"
+        },
+        {
+          "block_id": "p1_b1",
+          "page_number": 1,
+          "text": "N° Facture: FAC-2026-2824 | Date: 2026-02-16 | Page 1/2",
+          "bbox": {
+            "x1": 120.0,
+            "y1": 200.0,
+            "x2": 980.0,
+            "y2": 240.0
+          },
+          "reading_order": 1,
+          "source_tier": "tier1_pymupdf",
+          "confidence": 1.0,
+          "language": "fr"
+        }
+      ],
+      "classification": {
+        "category": "invoice",
+        "confidence": 0.96,
+        "is_fallback": false
+      },
+      "ocr_failed": false,
+      "warnings": []
+    },
+    {
+      "page_number": 2,
+      "width": 1240,
+      "height": 1754,
+      "is_digital": true,
+      "image_path": "data/outputs/mock_run_001/pages/page_02.png",
+      "original_image_path": "data/outputs/mock_run_001/pages/page_02_raw.png",
+      "skew_angle_deg": 0.0,
+      "text_blocks": [
+        {
+          "block_id": "p2_b0",
+          "page_number": 2,
+          "text": "FACTURE — Lambert Durand S.A.",
+          "bbox": {
+            "x1": 120.0,
+            "y1": 110.0,
+            "x2": 1080.0,
+            "y2": 180.0
+          },
+          "reading_order": 0,
+          "source_tier": "tier1_pymupdf",
+          "confidence": 1.0,
+          "language": "fr"
+        },
+        {
+          "block_id": "p2_b1",
+          "page_number": 2,
+          "text": "Total TTC 7842.25 EUR",
+          "bbox": {
+            "x1": 760.0,
+            "y1": 920.0,
+            "x2": 1100.0,
+            "y2": 965.0
+          },
+          "reading_order": 1,
+          "source_tier": "tier1_pymupdf",
+          "confidence": 1.0,
+          "language": "fr"
+        }
+      ],
+      "classification": {
+        "category": "invoice",
+        "confidence": 0.94,
+        "is_fallback": false
+      },
+      "ocr_failed": false,
+      "warnings": []
+    },
+    {
+      "page_number": 3,
+      "width": 1240,
+      "height": 1754,
+      "is_digital": true,
+      "image_path": "data/outputs/mock_run_001/pages/page_03.png",
+      "original_image_path": "data/outputs/mock_run_001/pages/page_03_raw.png",
+      "skew_angle_deg": 0.0,
+      "text_blocks": [
+        {
+          "block_id": "p3_b0",
+          "page_number": 3,
+          "text": "Annual Performance Report 2026 (#1)",
+          "bbox": {
+            "x1": 150.0,
+            "y1": 115.0,
+            "x2": 1090.0,
+            "y2": 185.0
+          },
+          "reading_order": 0,
+          "source_tier": "tier1_pymupdf",
+          "confidence": 1.0,
+          "language": "en"
+        },
+        {
+          "block_id": "p3_b1",
+          "page_number": 3,
+          "text": "Alison Lucas — 2026-04-05",
+          "bbox": {
+            "x1": 150.0,
+            "y1": 200.0,
+            "x2": 760.0,
+            "y2": 235.0
+          },
+          "reading_order": 1,
+          "source_tier": "tier1_pymupdf",
+          "confidence": 1.0,
+          "language": "en"
+        }
+      ],
+      "classification": {
+        "category": "report",
+        "confidence": 0.93,
+        "is_fallback": false
+      },
+      "ocr_failed": false,
+      "warnings": []
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "doc_01",
+      "category": "invoice",
+      "category_confidence": 0.95,
+      "page_numbers": [
+        1,
+        2
+      ],
+      "boundary_score": null,
+      "boundary_reasons": [],
+      "layout_regions": [
+        {
+          "region_id": "r1_0",
+          "page_number": 1,
+          "label": "title",
+          "bbox": {
+            "x1": 110.0,
+            "y1": 100.0,
+            "x2": 1120.0,
+            "y2": 190.0
+          },
+          "confidence": 0.97
+        },
+        {
+          "region_id": "r1_1",
+          "page_number": 1,
+          "label": "table",
+          "bbox": {
+            "x1": 110.0,
+            "y1": 310.0,
+            "x2": 1120.0,
+            "y2": 760.0
+          },
+          "confidence": 0.95
+        },
+        {
+          "region_id": "r2_0",
+          "page_number": 2,
+          "label": "table",
+          "bbox": {
+            "x1": 110.0,
+            "y1": 310.0,
+            "x2": 1120.0,
+            "y2": 760.0
+          },
+          "confidence": 0.94
+        },
+        {
+          "region_id": "r2_1",
+          "page_number": 2,
+          "label": "text",
+          "bbox": {
+            "x1": 680.0,
+            "y1": 810.0,
+            "x2": 1120.0,
+            "y2": 980.0
+          },
+          "confidence": 0.91
+        }
+      ],
+      "tables": [
+        {
+          "table_id": "tbl_01",
+          "page_number": 1,
+          "bbox": {
+            "x1": 110.0,
+            "y1": 310.0,
+            "x2": 1120.0,
+            "y2": 760.0
+          },
+          "source_method": "pymupdf",
+          "headers": [
+            "Description",
+            "Qté",
+            "Prix unitaire",
+            "Total HT"
+          ],
+          "rows": [
+            [
+              "Incentivize strategic e-markets",
+              "1",
+              "340.16",
+              "340.16"
+            ],
+            [
+              "Synthesize global networks",
+              "2",
+              "119.86",
+              "239.72"
+            ],
+            [
+              "Enable e-business applications",
+              "1",
+              "312.60",
+              "312.60"
+            ],
+            [
+              "Envisioneer user-centric platforms",
+              "5",
+              "61.95",
+              "309.75"
+            ],
+            [
+              "Empower rich architectures",
+              "4",
+              "38.51",
+              "154.04"
+            ],
+            [
+              "Whiteboard one-to-one functionalities",
+              "1",
+              "117.92",
+              "117.92"
+            ]
+          ],
+          "json_path": "data/outputs/mock_run_001/tables/tbl_01.json",
+          "csv_path": "data/outputs/mock_run_001/tables/tbl_01.csv",
+          "confidence": 0.96
+        },
+        {
+          "table_id": "tbl_02",
+          "page_number": 2,
+          "bbox": {
+            "x1": 110.0,
+            "y1": 310.0,
+            "x2": 1120.0,
+            "y2": 760.0
+          },
+          "source_method": "pymupdf",
+          "headers": [
+            "Description",
+            "Qté",
+            "Prix unitaire",
+            "Total HT"
+          ],
+          "rows": [
+            [
+              "Cultivate front-end technologies",
+              "5",
+              "280.86",
+              "1404.30"
+            ],
+            [
+              "Disintermediate plug-and-play communities",
+              "5",
+              "109.51",
+              "547.55"
+            ],
+            [
+              "Brand seamless infrastructures",
+              "5",
+              "203.30",
+              "1016.50"
+            ],
+            [
+              "Incentivize world-class solutions",
+              "4",
+              "275.44",
+              "1101.76"
+            ],
+            [
+              "Incubate compelling e-tailers",
+              "1",
+              "347.49",
+              "347.49"
+            ],
+            [
+              "Expedite bleeding-edge paradigms",
+              "2",
+              "321.71",
+              "643.42"
+            ]
+          ],
+          "json_path": "data/outputs/mock_run_001/tables/tbl_02.json",
+          "csv_path": "data/outputs/mock_run_001/tables/tbl_02.csv",
+          "confidence": 0.95
+        }
+      ],
+      "figures": [],
+      "extracted_fields": {
+        "doc_type": "invoice",
+        "invoice_number": {
+          "value": "FAC-2026-2824",
+          "page_number": 1,
+          "bbox": {
+            "x1": 240.0,
+            "y1": 200.0,
+            "x2": 460.0,
+            "y2": 240.0
+          },
+          "confidence": 0.99,
+          "source": "regex"
+        },
+        "issue_date": {
+          "value": "2026-02-16",
+          "page_number": 1,
+          "bbox": {
+            "x1": 540.0,
+            "y1": 200.0,
+            "x2": 700.0,
+            "y2": 240.0
+          },
+          "confidence": 0.98,
+          "source": "regex"
+        },
+        "vendor_name": {
+          "value": "Lambert Durand S.A.",
+          "page_number": 1,
+          "bbox": {
+            "x1": 320.0,
+            "y1": 110.0,
+            "x2": 980.0,
+            "y2": 180.0
+          },
+          "confidence": 0.92,
+          "source": "heuristic"
+        },
+        "currency": {
+          "value": "EUR",
+          "page_number": 2,
+          "bbox": {
+            "x1": 1020.0,
+            "y1": 920.0,
+            "x2": 1095.0,
+            "y2": 965.0
+          },
+          "confidence": 0.99,
+          "source": "regex"
+        },
+        "subtotal": {
+          "value": 6535.21,
+          "page_number": 2,
+          "bbox": {
+            "x1": 860.0,
+            "y1": 820.0,
+            "x2": 1010.0,
+            "y2": 860.0
+          },
+          "confidence": 0.97,
+          "source": "regex"
+        },
+        "tax_amount": {
+          "value": 1307.04,
+          "page_number": 2,
+          "bbox": {
+            "x1": 860.0,
+            "y1": 870.0,
+            "x2": 1010.0,
+            "y2": 910.0
+          },
+          "confidence": 0.97,
+          "source": "regex"
+        },
+        "total_amount": {
+          "value": 7842.25,
+          "page_number": 2,
+          "bbox": {
+            "x1": 860.0,
+            "y1": 920.0,
+            "x2": 1010.0,
+            "y2": 965.0
+          },
+          "confidence": 0.98,
+          "source": "regex"
+        },
+        "line_items": [
+          {
+            "description": "Incentivize strategic e-markets",
+            "quantity": 1.0,
+            "unit_price": 340.16,
+            "line_total": 340.16
+          },
+          {
+            "description": "Synthesize global networks",
+            "quantity": 2.0,
+            "unit_price": 119.86,
+            "line_total": 239.72
+          },
+          {
+            "description": "Enable e-business applications",
+            "quantity": 1.0,
+            "unit_price": 312.6,
+            "line_total": 312.6
+          },
+          {
+            "description": "Envisioneer user-centric platforms",
+            "quantity": 5.0,
+            "unit_price": 61.95,
+            "line_total": 309.75
+          },
+          {
+            "description": "Empower rich architectures",
+            "quantity": 4.0,
+            "unit_price": 38.51,
+            "line_total": 154.04
+          },
+          {
+            "description": "Whiteboard one-to-one functionalities",
+            "quantity": 1.0,
+            "unit_price": 117.92,
+            "line_total": 117.92
+          },
+          {
+            "description": "Cultivate front-end technologies",
+            "quantity": 5.0,
+            "unit_price": 280.86,
+            "line_total": 1404.3
+          },
+          {
+            "description": "Disintermediate plug-and-play communities",
+            "quantity": 5.0,
+            "unit_price": 109.51,
+            "line_total": 547.55
+          },
+          {
+            "description": "Brand seamless infrastructures",
+            "quantity": 5.0,
+            "unit_price": 203.3,
+            "line_total": 1016.5
+          },
+          {
+            "description": "Incentivize world-class solutions",
+            "quantity": 4.0,
+            "unit_price": 275.44,
+            "line_total": 1101.76
+          },
+          {
+            "description": "Incubate compelling e-tailers",
+            "quantity": 1.0,
+            "unit_price": 347.49,
+            "line_total": 347.49
+          },
+          {
+            "description": "Expedite bleeding-edge paradigms",
+            "quantity": 2.0,
+            "unit_price": 321.71,
+            "line_total": 643.42
+          }
+        ]
+      },
+      "validations": [
+        {
+          "rule": "invoice_math_check",
+          "passed": true,
+          "message": "subtotal (6535.21) + tax_amount (1307.04) == total_amount (7842.25).",
+          "severity": "info"
+        },
+        {
+          "rule": "required_fields_present",
+          "passed": true,
+          "message": "All core invoice fields extracted.",
+          "severity": "info"
+        }
+      ]
+    },
+    {
+      "doc_id": "doc_02",
+      "category": "report",
+      "category_confidence": 0.93,
+      "page_numbers": [
+        3
+      ],
+      "boundary_score": 0.94,
+      "boundary_reasons": [
+        "category_change",
+        "language_change",
+        "page_reset"
+      ],
+      "layout_regions": [
+        {
+          "region_id": "r3_0",
+          "page_number": 3,
+          "label": "title",
+          "bbox": {
+            "x1": 140.0,
+            "y1": 105.0,
+            "x2": 1100.0,
+            "y2": 195.0
+          },
+          "confidence": 0.96
+        },
+        {
+          "region_id": "r3_1",
+          "page_number": 3,
+          "label": "figure",
+          "bbox": {
+            "x1": 180.0,
+            "y1": 480.0,
+            "x2": 1060.0,
+            "y2": 950.0
+          },
+          "confidence": 0.94
+        },
+        {
+          "region_id": "r3_2",
+          "page_number": 3,
+          "label": "caption",
+          "bbox": {
+            "x1": 180.0,
+            "y1": 960.0,
+            "x2": 820.0,
+            "y2": 1000.0
+          },
+          "confidence": 0.88
+        },
+        {
+          "region_id": "r3_3",
+          "page_number": 3,
+          "label": "table",
+          "bbox": {
+            "x1": 240.0,
+            "y1": 1080.0,
+            "x2": 1000.0,
+            "y2": 1340.0
+          },
+          "confidence": 0.93
+        }
+      ],
+      "tables": [
+        {
+          "table_id": "tbl_03",
+          "page_number": 3,
+          "bbox": {
+            "x1": 240.0,
+            "y1": 1080.0,
+            "x2": 1000.0,
+            "y2": 1340.0
+          },
+          "source_method": "pymupdf",
+          "headers": [
+            "Quarter",
+            "Revenue (M)"
+          ],
+          "rows": [
+            [
+              "Q1",
+              "50.4"
+            ],
+            [
+              "Q2",
+              "50.6"
+            ],
+            [
+              "Q3",
+              "25.1"
+            ],
+            [
+              "Q4",
+              "39.0"
+            ]
+          ],
+          "json_path": "data/outputs/mock_run_001/tables/tbl_03.json",
+          "csv_path": "data/outputs/mock_run_001/tables/tbl_03.csv",
+          "confidence": 0.94
+        }
+      ],
+      "figures": [
+        {
+          "figure_id": "fig_01",
+          "page_number": 3,
+          "label": "figure",
+          "bbox": {
+            "x1": 180.0,
+            "y1": 480.0,
+            "x2": 1060.0,
+            "y2": 950.0
+          },
+          "confidence": 0.94,
+          "crop_path": "data/outputs/mock_run_001/figures/fig_01.png",
+          "caption": "Figure 1: Quarterly revenue overview.",
+          "metadata": {
+            "width": 880,
+            "height": 470,
+            "source": "mock"
+          }
+        }
+      ],
+      "extracted_fields": {
+        "doc_type": "report",
+        "title": {
+          "value": "Annual Performance Report 2026 (#1)",
+          "page_number": 3,
+          "bbox": {
+            "x1": 150.0,
+            "y1": 115.0,
+            "x2": 1090.0,
+            "y2": 185.0
+          },
+          "confidence": 0.97,
+          "source": "heuristic"
+        },
+        "authors": {
+          "value": "Alison Lucas",
+          "page_number": 3,
+          "bbox": {
+            "x1": 150.0,
+            "y1": 200.0,
+            "x2": 490.0,
+            "y2": 235.0
+          },
+          "confidence": 0.9,
+          "source": "heuristic"
+        },
+        "date": {
+          "value": "2026-04-05",
+          "page_number": 3,
+          "bbox": {
+            "x1": 520.0,
+            "y1": 200.0,
+            "x2": 700.0,
+            "y2": 235.0
+          },
+          "confidence": 0.96,
+          "source": "regex"
+        },
+        "section_headings": [
+          "1. Summary",
+          "2. Quarterly Metrics"
+        ]
+      },
+      "validations": [
+        {
+          "rule": "report_has_title",
+          "passed": true,
+          "message": "Report title extracted.",
+          "severity": "info"
+        },
+        {
+          "rule": "table_values_cross_check",
+          "passed": false,
+          "message": "Sample warning flag for UI testing (non-blocking validation).",
+          "severity": "warning"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

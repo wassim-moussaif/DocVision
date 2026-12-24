@@ -1,0 +1,21 @@
+{
+  "source_filename": "report_en_01.pdf",
+  "language": "en",
+  "category": "report",
+  "page_numbers": [
+    1
+  ],
+  "is_digital": true,
+  "has_table": true,
+  "has_figure": true,
+  "extracted_fields": {
+    "doc_type": "report",
+    "title": "Annual Performance Report 2026 (#1)",
+    "authors": "Alison Lucas",
+    "date": "2026-04-05",
+    "section_headings": [
+      "1. Summary",
+      "2. Quarterly Metrics"
+    ]
+  }
+}
