@@ -1,0 +1,1993 @@
+{
+  "bboxes": [
+    [
+      77.04248366013073,
+      42.55816824494957,
+      610.6721217320262,
+      31.373567550505072
+    ],
+    [
+      113.01814636437909,
+      102.15750505050505,
+      463.8848144199347,
+      11.740947916666755
+    ],
+    [
+      113.01814636437909,
+      131.5097777777778,
+      793.835228635621,
+      56.23644381313136
+    ],
+    [
+      113.01794035947712,
+      437.1073156565657,
+      822.2332438725491,
+      205.1072626262627
+    ],
+    [
+      113.01797888071896,
+      407.7550558712121,
+      272.48961262254903,
+      11.740896148989918
+    ],
+    [
+      113.01794035947712,
+      660.2916827651516,
+      805.3101756535948,
+      145.70208049242427
+    ],
+    [
+      113.01796715686275,
+      824.0708418560606,
+      804.9656517156864,
+      145.69814614898988
+    ],
+    [
+      64.35894272875817,
+      980.729833270202,
+      368.16225008169937,
+      11.64772986111111
+    ],
+    [
+      118.34175317482142,
+      190.2813680524448,
+      726.7857164675901,
+      197.20908776309182
+    ]
+  ],
+  "category_id": [
+    6,
+    8,
+    10,
+    10,
+    8,
+    10,
+    10,
+    5,
+    9
+  ],
+  "segmentation": [
+    [
+      [
+        77.04248366013073,
+        42.55816824494957,
+        77.04248366013073,
+        73.93173579545464,
+        687.714605392157,
+        73.93173579545464,
+        687.714605392157,
+        42.55816824494957
+      ]
+    ],
+    [
+      [
+        113.01814636437909,
+        102.15750505050505,
+        113.01814636437909,
+        113.8984529671718,
+        576.9029607843138,
+        113.8984529671718,
+        576.9029607843138,
+        102.15750505050505
+      ]
+    ],
+    [
+      [
+        113.01814636437909,
+        131.5097777777778,
+        113.01814636437909,
+        187.74622159090916,
+        906.853375,
+        187.74622159090916,
+        906.853375,
+        131.5097777777778
+      ]
+    ],
+    [
+      [
+        113.01794035947712,
+        437.1073156565657,
+        113.01794035947712,
+        642.2145782828284,
+        935.2511842320263,
+        642.2145782828284,
+        935.2511842320263,
+        437.1073156565657
+      ]
+    ],
+    [
+      [
+        113.01797888071896,
+        407.7550558712121,
+        113.01797888071896,
+        419.495952020202,
+        385.507591503268,
+        419.495952020202,
+        385.507591503268,
+        407.7550558712121
+      ]
+    ],
+    [
+      [
+        113.01794035947712,
+        660.2916827651516,
+        113.01794035947712,
+        805.9937632575759,
+        918.328116013072,
+        805.9937632575759,
+        918.328116013072,
+        660.2916827651516
+      ]
+    ],
+    [
+      [
+        113.01796715686275,
+        824.0708418560606,
+        113.01796715686275,
+        969.7689880050505,
+        917.9836188725491,
+        969.7689880050505,
+        917.9836188725491,
+        824.0708418560606
+      ]
+    ],
+    [
+      [
+        64.35894272875817,
+        980.729833270202,
+        64.35894272875817,
+        992.3775631313131,
+        432.52119281045753,
+        992.3775631313131,
+        432.52119281045753,
+        980.729833270202
+      ]
+    ],
+    [
+      [
+        118.34175317482142,
+        190.2813680524448,
+        118.34175317482142,
+        387.4904558155366,
+        845.1274696424115,
+        387.4904558155366,
+        845.1274696424115,
+        190.2813680524448
+      ]
+    ]
+  ],
+  "area": [
+    19158.96306236998,
+    5446.447445437077,
+    44642.47023205138,
+    168646.00989101082,
+    3199.2722434798407,
+    117335.3680344484,
+    117282.00316858896,
+    4288.254434010466,
+    143328.74814381855
+  ],
+  "pdf_cells": [
+    [
+      {
+        "bbox": [
+          77.04248366013073,
+          42.55816824494957,
+          610.6721217320262,
+          14.549318497474815
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Optima-Bold",
+          "size": 1.0
+        },
+        "text": "SHENANDOAH TELECOMMUNICATIONS COMPANY AND SUBSIDIARIES"
+      },
+      {
+        "bbox": [
+          77.04248366013073,
+          59.38243023989901,
+          448.4133823529411,
+          14.549305555555634
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Optima-Bold",
+          "size": 1.0
+        },
+        "text": "NOTES TO CONSOLIDATED FINANCIAL STATEMENTS"
+      }
+    ],
+    [
+      {
+        "bbox": [
+          113.01814636437909,
+          102.15750505050505,
+          463.8848144199347,
+          11.740947916666755
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Bold",
+          "size": 1.0
+        },
+        "text": "Note 1. Summary of Significant Accounting Policies (Continued)"
+      }
+    ],
+    [
+      {
+        "bbox": [
+          113.01814636437909,
+          131.5097777777778,
+          781.7355055964052,
+          11.74093497474746
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "potentially dilutive securities would be antidilutive to the net loss per share from continuing operations. In 2003 and"
+      },
+      {
+        "bbox": [
+          113.01814636437909,
+          146.4194381313132,
+          793.835228635621,
+          11.74093497474746
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "2001, all options were dilutive. There were no adjustments to net income (loss) in the computation of diluted earnings"
+      },
+      {
+        "bbox": [
+          113.01814636437909,
+          161.32911142676778,
+          788.944739256536,
+          11.740934974747347
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "per share for any of the years presented. The following tables show the computation of basic and diluted earnings per"
+      },
+      {
+        "bbox": [
+          113.01814636437909,
+          176.00528661616158,
+          209.70417553104573,
+          11.740934974747574
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "share for 2003, 2002 and 2001:"
+      }
+    ],
+    [
+      {
+        "bbox": [
+          113.01797888071896,
+          437.1073156565657,
+          807.8881293709152,
+          11.740896148989918
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "In December 2003, the FASB issued FASB Interpretation No. 46 (revised December 2003),“Consolidation of Variable"
+      },
+      {
+        "bbox": [
+          113.01797888071896,
+          452.01698895202026,
+          683.4717535539216,
+          11.740896148989918
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "Interest Entities,” which addresses how a business enterprise should evaluate whether it has a contro"
+      },
+      {
+        "bbox": [
+          785.2969334150326,
+          452.01698895202026,
+          93.15690727124183,
+          11.740896148989918
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "lling financial"
+      },
+      {
+        "bbox": [
+          113.01799227941177,
+          466.69311237373734,
+          768.2989313316994,
+          11.7409090909091
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "interest in an entity through means other than voting rights and accordingly should consolidate the entity. FIN 46R"
+      },
+      {
+        "bbox": [
+          113.01799227941177,
+          481.6066941287879,
+          822.2331919526146,
+          11.740896148989918
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "replaces FASB Interpretation No. 46, “Consolidation of Variable Interest Entities,” (VIE), which was issued in January"
+      },
+      {
+        "bbox": [
+          113.01799227941177,
+          496.5163674242425,
+          787.8795130310459,
+          11.740896148989805
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "2003. The Company will be required to apply FIN 46R to variable interests in VIEs created after December 31, 2003."
+      },
+      {
+        "bbox": [
+          113.01799227941177,
+          511.429949179293,
+          800.2354190767974,
+          11.740896148989862
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "For variable interests in VIEs created before January 1, 2004, the Interpretation will be applied beginning on January 1,"
+      },
+      {
+        "bbox": [
+          113.01799227941177,
+          526.3395707070707,
+          788.9514419526145,
+          11.740896148989862
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "2005, except it must be applied in the fourth quarter of 2003 for any VIE’s that are considered to be special purpose"
+      },
+      {
+        "bbox": [
+          113.01799227941177,
+          541.2492440025253,
+          784.1329035539216,
+          11.740896148989975
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "entities. For any VIEs that must be consolidated under FIN 46R that were created before January 1, 2004, the assets,"
+      },
+      {
+        "bbox": [
+          113.01799227941177,
+          556.1589172979799,
+          759.3918655637256,
+          11.740896148989862
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "liabilities and non-controlling interests of the VIE initially would be measured at their carrying amounts with any"
+      },
+      {
+        "bbox": [
+          113.01794035947712,
+          571.0685776515152,
+          793.1581139705881,
+          11.740896148989918
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "difference between the net amount added to the balance sheet and any previously recognized interest being recognized"
+      },
+      {
+        "bbox": [
+          113.01794035947712,
+          585.9782509469698,
+          783.6639509803921,
+          11.740896148989862
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "as the cumulative effect of an accounting change. If determining the carrying amounts is not practicable, fair value at"
+      },
+      {
+        "bbox": [
+          113.01794035947712,
+          600.6543873106061,
+          771.5283361928106,
+          11.740896148989918
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "the date FIN 46R first applies may be used to measure the assets, liabilities and non-controlling interest of the VIE."
+      },
+      {
+        "bbox": [
+          113.01794035947712,
+          615.5640088383839,
+          799.8304620098039,
+          11.740896148989862
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "The Company is evaluating the impact of applying FIN 46R to existing VIEs in which it has variable interests and does"
+      },
+      {
+        "bbox": [
+          113.01794035947712,
+          630.4736821338383,
+          734.4704828431372,
+          11.740896148989975
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "not believe the application will have a material impact on the Company’s consolidated financial statements."
+      }
+    ],
+    [
+      {
+        "bbox": [
+          113.01797888071896,
+          407.7550558712121,
+          272.48961262254903,
+          11.740896148989918
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-BoldItalic",
+          "size": 1.0
+        },
+        "text": "Recently Issued Accounting Standards:"
+      }
+    ],
+    [
+      {
+        "bbox": [
+          113.01794035947712,
+          660.2916827651516,
+          805.3101756535948,
+          11.740896148989918
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "In May 2003, the Financial Accounting Standards Board (“FASB”) issued SFAS No. 150, “Accounting for Certain"
+      },
+      {
+        "bbox": [
+          113.01794035947712,
+          675.2013431186869,
+          797.3803602941176,
+          11.740896148989975
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "Financial Instruments with Characteristics of Liabilities and Equity,” which was effective at the beginning of the first"
+      },
+      {
+        "bbox": [
+          113.01794035947712,
+          690.1110164141414,
+          722.059993872549,
+          11.740896148989862
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "interim period beginning after June 15, 2003. This Statement establishes standards for the classification and"
+      },
+      {
+        "bbox": [
+          113.01794035947712,
+          705.023252209596,
+          765.7844840686274,
+          11.74092203282828
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "measurement of certain financial instruments with characteristics of both liabilities and equity. The Statement also"
+      },
+      {
+        "bbox": [
+          113.01794035947712,
+          719.6993885732323,
+          790.8456000816994,
+          11.7409090909091
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "includes required disclosures for financial instruments within its scope. For the Company, the Statement was effective"
+      },
+      {
+        "bbox": [
+          113.01794035947712,
+          734.6090359848486,
+          762.8053684640523,
+          11.7409090909091
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "for instruments entered into or modified after May 31, 2003 and otherwise will be effective as of January 1, 2004,"
+      },
+      {
+        "bbox": [
+          113.01794035947712,
+          749.5186833964647,
+          800.8398190359477,
+          11.74092203282828
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "except for mandatorily redeemable financial instruments. For certain mandatorily redeemable financial instruments, the"
+      },
+      {
+        "bbox": [
+          113.01794035947712,
+          764.4283308080808,
+          786.1673124999999,
+          11.74092203282828
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "Statement will be effective for the Company on January 1, 2005. The effective date has been deferred indefinitely for"
+      },
+      {
+        "bbox": [
+          113.01796715686275,
+          779.3405924873737,
+          750.5442983660132,
+          11.7409090909091
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "certain other types of mandatorily redeemable financial instruments. The Company currently does not have any"
+      },
+      {
+        "bbox": [
+          113.01796715686275,
+          794.2528412247475,
+          430.6823126633987,
+          11.74092203282828
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "financial instruments that are within the scope of this Statement."
+      }
+    ],
+    [
+      {
+        "bbox": [
+          113.01796715686275,
+          824.0708418560606,
+          769.7425651143792,
+          11.740909090909042
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "In December 2003, the Financial Accounting Standards Board issued FASB Statement No. 132(R). Statement No."
+      },
+      {
+        "bbox": [
+          113.01796715686275,
+          838.9804892676768,
+          758.5729625816994,
+          11.74092203282828
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "132(R) is a revision of Statement No. 132, “Employers’ Disclosures about Pensions and Other Postretirement"
+      },
+      {
+        "bbox": [
+          113.01796715686275,
+          853.6566256313131,
+          804.9656517156864,
+          11.7409090909091
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "Benefits.” SFAS 132(R) is effective for financial statements with fiscal years ending after December 15, 2003. SFAS"
+      },
+      {
+        "bbox": [
+          113.01796715686275,
+          868.5701815025252,
+          781.4303453431373,
+          11.7409090909091
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "132(R) requires additional disclosures including information describing the types of plan assets, investment strategy,"
+      },
+      {
+        "bbox": [
+          113.01796715686275,
+          883.4798289141414,
+          761.2538902777778,
+          11.74092203282828
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "measurement date(s), plan obligations, cash flows, and components of net periodic benefit cost recognized during"
+      },
+      {
+        "bbox": [
+          113.01796715686275,
+          898.3894789141415,
+          786.4591427287581,
+          11.74091685606058
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "interim periods. The objectives of the revisions are to provide qualitative information about the items in the financial"
+      },
+      {
+        "bbox": [
+          113.01796715686275,
+          913.2991276199494,
+          781.6505361111111,
+          11.740918150252526
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "statements, quantitative information about items recognized or disclosed in the financial statements, information that"
+      },
+      {
+        "bbox": [
+          113.01796715686275,
+          928.2087776199495,
+          792.5047669117647,
+          11.740916856060608
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "enables users of financial statements to assess the effect that pension plans and other postretirement benefit plans have"
+      },
+      {
+        "bbox": [
+          113.01796715686275,
+          943.1184315025253,
+          770.2237289215686,
+          11.740907796717167
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "on entities’ results of operations, and information to facilitate assessments of future earnings and cash flows. The"
+      },
+      {
+        "bbox": [
+          113.01796715686275,
+          958.0280815025253,
+          689.2442068627452,
+          11.740906502525256
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "Company has adopted this statement effective December 31, 2003 with disclosures included in Note 9."
+      }
+    ],
+    [
+      {
+        "bbox": [
+          64.35894272875817,
+          981.7729506628788,
+          319.03629460784316,
+          10.5813170138889
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Optima",
+          "size": 1.0
+        },
+        "text": "SHENANDOAH TELECOMMUNICATIONS COMPANY"
+      },
+      {
+        "bbox": [
+          391.5751225490196,
+          980.729833270202,
+          17.388153594771268,
+          11.64772986111111
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/EKNAFH+ZapfDingbats",
+          "size": 1.0
+        },
+        "text": "■ "
+      },
+      {
+        "bbox": [
+          417.627205882353,
+          981.7729506628788,
+          14.893986928104539,
+          10.5813170138889
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Optima",
+          "size": 1.0
+        },
+        "text": "22"
+      }
+    ],
+    [
+      {
+        "bbox": [
+          592.0547385620915,
+          191.61205050505043,
+          33.76470588235293,
+          11.740934974747574
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Bold",
+          "size": 1.0
+        },
+        "text": "2003"
+      },
+      {
+        "bbox": [
+          684.0032512254902,
+          191.14615435606072,
+          33.76472263071901,
+          11.740947916666528
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "2002"
+      },
+      {
+        "bbox": [
+          800.6723856209151,
+          191.14615435606072,
+          33.76470588235293,
+          11.740947916666528
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "2001"
+      },
+      {
+        "bbox": [
+          119.65012581699347,
+          206.75372064393946,
+          197.5538774509804,
+          11.74093497474746
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "Basic income (loss) per share"
+      },
+      {
+        "bbox": [
+          560.0988729575164,
+          206.75372064393946,
+          276.37922467320254,
+          11.74093497474746
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Italic",
+          "size": 1.0
+        },
+        "text": "(in thousands, except per share amounts)"
+      },
+      {
+        "bbox": [
+          136.40200563725492,
+          224.69159595959604,
+          305.6845307189542,
+          11.740934974747347
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "Net income (loss) from continuing operations"
+      },
+      {
+        "bbox": [
+          575.3067242647058,
+          225.1573238636364,
+          8.441193218954254,
+          11.74093497474746
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Bold",
+          "size": 1.0
+        },
+        "text": "$"
+      },
+      {
+        "bbox": [
+          587.5329142156863,
+          224.69159595959604,
+          37.98527736928099,
+          11.740934974747347
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "9,761"
+      },
+      {
+        "bbox": [
+          676.2152777777778,
+          224.69159595959604,
+          60.73935620915029,
+          11.740934974747347
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "$ (2,893)"
+      },
+      {
+        "bbox": [
+          786.8549836601308,
+          224.69159595959604,
+          49.692368464052265,
+          11.740934974747347
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "$ 9,694"
+      },
+      {
+        "bbox": [
+          136.40282463235295,
+          243.32798547979814,
+          249.829920874183,
+          11.740934974747347
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "Weighted average shares outstanding"
+      },
+      {
+        "bbox": [
+          593.5616225490196,
+          243.7937133838384,
+          37.98527736928099,
+          11.740947916666755
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Bold",
+          "size": 1.0
+        },
+        "text": "7,577"
+      },
+      {
+        "bbox": [
+          693.047368872549,
+          243.32798547979814,
+          37.98527736928111,
+          11.740934974747347
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "7,542"
+      },
+      {
+        "bbox": [
+          798.5620747549019,
+          243.32798547979814,
+          37.98527736928111,
+          11.740934974747347
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "7,523"
+      },
+      {
+        "bbox": [
+          119.65033014705884,
+          261.96429734848493,
+          356.80000114379084,
+          11.740947916666642
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "Basic income (loss) per share - continuing operations"
+      },
+      {
+        "bbox": [
+          575.3067242647058,
+          262.4300381944445,
+          8.441193218954254,
+          11.74093497474746
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Bold",
+          "size": 1.0
+        },
+        "text": "$"
+      },
+      {
+        "bbox": [
+          597.1795375816994,
+          262.4300381944445,
+          29.54413439542475,
+          11.74093497474746
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Bold",
+          "size": 1.0
+        },
+        "text": "1.29"
+      },
+      {
+        "bbox": [
+          676.2152777777778,
+          261.96429734848493,
+          8.284277777777788,
+          11.740947916666642
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "$"
+      },
+      {
+        "bbox": [
+          696.9259387254901,
+          261.96429734848493,
+          40.02956617647067,
+          11.740947916666642
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "(0.38)"
+      },
+      {
+        "bbox": [
+          786.8549836601308,
+          261.96429734848493,
+          8.441193218954254,
+          11.740947916666642
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "$"
+      },
+      {
+        "bbox": [
+          807.0032679738562,
+          261.96429734848493,
+          29.544084150326853,
+          11.740947916666642
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "1.29"
+      },
+      {
+        "bbox": [
+          119.65033014705884,
+          296.9074791666667,
+          239.28540923202613,
+          11.740947916666755
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "Effect of stock options outstanding:"
+      },
+      {
+        "bbox": [
+          119.65033014705884,
+          312.04955050505055,
+          249.87071151960785,
+          11.74093497474746
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "Weighted average shares outstanding"
+      },
+      {
+        "bbox": [
+          588.7385955882353,
+          312.5154337121212,
+          37.98527736928111,
+          11.740934974747574
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Bold",
+          "size": 1.0
+        },
+        "text": "7,577"
+      },
+      {
+        "bbox": [
+          693.047368872549,
+          312.04955050505055,
+          37.98527736928111,
+          11.74093497474746
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "7,542"
+      },
+      {
+        "bbox": [
+          798.5620747549019,
+          312.04955050505055,
+          37.98527736928111,
+          11.74093497474746
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "7,549"
+      },
+      {
+        "bbox": [
+          119.65033014705884,
+          327.1916089015152,
+          408.4397356209149,
+          11.74093497474746
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "Assumed exercise, at the strike price at the beginning of year"
+      },
+      {
+        "bbox": [
+          601.4003602941176,
+          327.8904466540405,
+          25.323512663398787,
+          11.74093497474746
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Bold",
+          "size": 1.0
+        },
+        "text": "172"
+      },
+      {
+        "bbox": [
+          725.6054722222223,
+          327.42470580808094,
+          5.621806781045734,
+          11.740934974747347
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "-"
+      },
+      {
+        "bbox": [
+          811.2226000816993,
+          327.42470580808094,
+          25.323529411764753,
+          11.740934974747347
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "104"
+      },
+      {
+        "bbox": [
+          119.64889983660132,
+          342.3369804292929,
+          405.32650580065354,
+          11.740947916666755
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "Assumed repurchase of options under treasury stock method"
+      },
+      {
+        "bbox": [
+          590.2445081699346,
+          343.0362193813131,
+          36.37132107843138,
+          11.740934974747574
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Bold",
+          "size": 1.0
+        },
+        "text": "(141)"
+      },
+      {
+        "bbox": [
+          725.6105804738562,
+          342.5704785353536,
+          5.621806781045848,
+          11.740947916666642
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "-"
+      },
+      {
+        "bbox": [
+          814.2429166666667,
+          342.5704785353536,
+          28.232352124182967,
+          11.740947916666642
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "(78)"
+      },
+      {
+        "bbox": [
+          119.6540114379085,
+          358.41162058080806,
+          218.19932026143795,
+          11.740857323232376
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "Diluted weighted average shares"
+      },
+      {
+        "bbox": [
+          588.7437038398693,
+          358.87734848484854,
+          37.98527736928099,
+          11.740857323232262
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Bold",
+          "size": 1.0
+        },
+        "text": "7,608"
+      },
+      {
+        "bbox": [
+          693.047368872549,
+          358.40750505050505,
+          37.98527736928111,
+          11.740896148989918
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "7,542"
+      },
+      {
+        "bbox": [
+          798.5620747549019,
+          358.40750505050505,
+          37.98527736928111,
+          11.740896148989918
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "7,548"
+      },
+      {
+        "bbox": [
+          119.65033014705884,
+          374.248401199495,
+          369.8230113562091,
+          11.740896148989918
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "Diluted income (loss) per share - continuing operations"
+      },
+      {
+        "bbox": [
+          575.3067242647058,
+          374.71414204545454,
+          8.441193218954254,
+          11.740896148989918
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Bold",
+          "size": 1.0
+        },
+        "text": "$"
+      },
+      {
+        "bbox": [
+          597.1795375816994,
+          374.71414204545454,
+          29.54413439542475,
+          11.740896148989918
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Bold",
+          "size": 1.0
+        },
+        "text": "1.28"
+      },
+      {
+        "bbox": [
+          680.4358492647059,
+          374.248401199495,
+          56.52047630718948,
+          11.740896148989918
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "$ (0.38)"
+      },
+      {
+        "bbox": [
+          786.8549836601308,
+          374.248401199495,
+          8.441193218954254,
+          11.740896148989918
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "$"
+      },
+      {
+        "bbox": [
+          807.9076797385621,
+          374.248401199495,
+          29.544151143790828,
+          11.740896148989918
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "1.28"
+      },
+      {
+        "bbox": [
+          798.9690767973857,
+          311.2531565656566,
+          37.68382352941171,
+          11.647727272727252
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "7,522"
+      },
+      {
+        "bbox": [
+          798.387925245098,
+          358.461382260101,
+          37.683823529411825,
+          11.647766098484908
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Roman",
+          "size": 1.0
+        },
+        "text": "7,549"
+      },
+      {
+        "bbox": [
+          575.820564133987,
+          224.03106628787873,
+          49.407679738562024,
+          11.647727272727366
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/Times-Bold",
+          "size": 1.0
+        },
+        "text": "$ 9,761"
+      }
+    ]
+  ],
+  "metadata": {
+    "coco_height": 1025,
+    "coco_width": 1025,
+    "collection": "ann_reports_00_04_fancy",
+    "doc_category": "financial_reports",
+    "image_id": 8,
+    "num_pages": 60,
+    "original_filename": "NASDAQ_SHEN_2003.pdf",
+    "original_height": 792.0,
+    "original_width": 612.0,
+    "page_hash": "683cf2dcdf4fef0cffa74f9cbca65599f1a750a3f90a0a2acc118cfcf3c97b30",
+    "page_no": 23
+  },
+  "modalities": [
+    "layout"
+  ]
+}

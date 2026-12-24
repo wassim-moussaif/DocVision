@@ -1,0 +1,66 @@
+{
+  "source_filename": "mixed_04_multi_cat_with_unknown.pdf",
+  "total_pages": 5,
+  "num_documents": 4,
+  "documents": [
+    {
+      "doc_id": "mixed_04_multi_cat_with_unknown_doc_01",
+      "category": "form",
+      "page_numbers": [
+        1
+      ],
+      "source_file": "rvlcdip_04.png",
+      "language": "en",
+      "is_digital": false,
+      "expected_boundary_before": false,
+      "expected_boundary_reasons": []
+    },
+    {
+      "doc_id": "mixed_04_multi_cat_with_unknown_doc_02",
+      "category": "unknown",
+      "page_numbers": [
+        2
+      ],
+      "source_file": "rvlcdip_07.png",
+      "language": "en",
+      "is_digital": false,
+      "expected_boundary_before": true,
+      "expected_boundary_reasons": [
+        "category_change",
+        "layout_change"
+      ]
+    },
+    {
+      "doc_id": "mixed_04_multi_cat_with_unknown_doc_03",
+      "category": "invoice",
+      "page_numbers": [
+        3,
+        4
+      ],
+      "source_file": "invoice_fr_03.pdf",
+      "language": "fr",
+      "is_digital": true,
+      "expected_boundary_before": true,
+      "expected_boundary_reasons": [
+        "category_change",
+        "language_change",
+        "page_reset"
+      ]
+    },
+    {
+      "doc_id": "mixed_04_multi_cat_with_unknown_doc_04",
+      "category": "receipt",
+      "page_numbers": [
+        5
+      ],
+      "source_file": "sroie_02.png",
+      "language": "en",
+      "is_digital": false,
+      "expected_boundary_before": true,
+      "expected_boundary_reasons": [
+        "category_change",
+        "layout_change"
+      ]
+    }
+  ]
+}

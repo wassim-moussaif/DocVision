@@ -1,0 +1,96 @@
+{
+  "source_filename": "invoice_en_02.pdf",
+  "language": "en",
+  "category": "invoice",
+  "page_numbers": [
+    1,
+    2
+  ],
+  "is_digital": true,
+  "has_table": true,
+  "has_figure": false,
+  "extracted_fields": {
+    "doc_type": "invoice",
+    "invoice_number": "INV-2026-1525",
+    "issue_date": "2026-05-09",
+    "vendor_name": "Ortiz, Bauer and Owens",
+    "currency": "USD",
+    "subtotal": 9069.98,
+    "tax_amount": 907.0,
+    "total_amount": 9976.98,
+    "line_items": [
+      {
+        "description": "Transform b2c supply-chains",
+        "quantity": 3.0,
+        "unit_price": 195.5,
+        "line_total": 586.5
+      },
+      {
+        "description": "Empower efficient e-business",
+        "quantity": 1.0,
+        "unit_price": 114.67,
+        "line_total": 114.67
+      },
+      {
+        "description": "Engineer end-to-end e-tailers",
+        "quantity": 5.0,
+        "unit_price": 397.46,
+        "line_total": 1987.3
+      },
+      {
+        "description": "Enhance cutting-edge e-services",
+        "quantity": 3.0,
+        "unit_price": 115.37,
+        "line_total": 346.11
+      },
+      {
+        "description": "Embrace cross-media synergies",
+        "quantity": 4.0,
+        "unit_price": 193.14,
+        "line_total": 772.56
+      },
+      {
+        "description": "Strategize synergistic models",
+        "quantity": 4.0,
+        "unit_price": 85.72,
+        "line_total": 342.88
+      },
+      {
+        "description": "Redefine mission-critical e-tailers",
+        "quantity": 2.0,
+        "unit_price": 129.82,
+        "line_total": 259.64
+      },
+      {
+        "description": "Embrace ubiquitous eyeballs",
+        "quantity": 5.0,
+        "unit_price": 254.07,
+        "line_total": 1270.35
+      },
+      {
+        "description": "Transition intuitive interfaces",
+        "quantity": 5.0,
+        "unit_price": 207.08,
+        "line_total": 1035.4
+      },
+      {
+        "description": "Whiteboard clicks-and-mortar action-items",
+        "quantity": 5.0,
+        "unit_price": 194.75,
+        "line_total": 973.75
+      },
+      {
+        "description": "Deliver cross-platform action-items",
+        "quantity": 2.0,
+        "unit_price": 448.86,
+        "line_total": 897.72
+      },
+      {
+        "description": "Embrace ubiquitous e-tailers",
+        "quantity": 2.0,
+        "unit_price": 241.55,
+        "line_total": 483.1
+      }
+    ]
+  }
+}

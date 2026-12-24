@@ -1,0 +1,2005 @@
+{
+  "bboxes": [
+    [
+      363.6220875771605,
+      78.52906437389777,
+      297.7717692901234,
+      10.204842151675507
+    ],
+    [
+      113.88888888888889,
+      143.05888242210472,
+      392.15737577160496,
+      184.4301481481482
+    ],
+    [
+      170.83333333333334,
+      335.8866308054086,
+      330.65780285493827,
+      10.885174603174733
+    ],
+    [
+      112.6927030673212,
+      361.107284713136,
+      390.2387317645523,
+      29.438093862483697
+    ],
+    [
+      113.88888888888889,
+      408.1970726043504,
+      392.25856288580246,
+      338.6922745443856
+    ],
+    [
+      113.88888888888889,
+      755.286995590829,
+      392.0812600308642,
+      184.43011199294529
+    ],
+    [
+      521.9907407407408,
+      143.05888242210472,
+      391.8158989197532,
+      30.167949441505016
+    ],
+    [
+      521.9907407407408,
+      181.6244320987655,
+      392.1203144290124,
+      300.12676102292767
+    ],
+    [
+      521.9907407407408,
+      519.0730279247501,
+      391.992774691358,
+      203.7128506760729
+    ],
+    [
+      521.9907407407408,
+      731.183527042916,
+      392.68798726851855,
+      145.86456231628452
+    ],
+    [
+      521.9907407407408,
+      885.4457378012934,
+      389.1200856481481,
+      30.16790123456792
+    ],
+    [
+      506.6286323302469,
+      988.9315708700765,
+      11.744918209876573,
+      8.844163991769545
+    ],
+    [
+      521.9907407407408,
+      498.6911108171664,
+      200.04586496913578,
+      12.245779247501446
+    ]
+  ],
+  "category_id": [
+    8,
+    10,
+    10,
+    9,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    5,
+    8
+  ],
+  "segmentation": [
+    [
+      [
+        363.6220875771605,
+        78.52906437389777,
+        363.6220875771605,
+        88.73390652557327,
+        661.393856867284,
+        88.73390652557327,
+        661.393856867284,
+        78.52906437389777
+      ]
+    ],
+    [
+      [
+        113.88888888888889,
+        143.05888242210472,
+        113.88888888888889,
+        327.4890305702529,
+        506.0462646604939,
+        327.4890305702529,
+        506.0462646604939,
+        143.05888242210472
+      ]
+    ],
+    [
+      [
+        170.83333333333334,
+        335.8866308054086,
+        170.83333333333334,
+        346.7718054085833,
+        501.49113618827164,
+        346.7718054085833,
+        501.49113618827164,
+        335.8866308054086
+      ]
+    ],
+    [
+      [
+        112.6927030673212,
+        361.107284713136,
+        112.6927030673212,
+        390.5453785756197,
+        502.9314348318735,
+        390.5453785756197,
+        502.9314348318735,
+        361.107284713136
+      ]
+    ],
+    [
+      [
+        113.88888888888889,
+        408.1970726043504,
+        113.88888888888889,
+        746.8893471487361,
+        506.1474517746914,
+        746.8893471487361,
+        506.1474517746914,
+        408.1970726043504
+      ]
+    ],
+    [
+      [
+        113.88888888888889,
+        755.286995590829,
+        113.88888888888889,
+        939.7171075837742,
+        505.9701489197531,
+        939.7171075837742,
+        505.9701489197531,
+        755.286995590829
+      ]
+    ],
+    [
+      [
+        521.9907407407408,
+        143.05888242210472,
+        521.9907407407408,
+        173.22683186360973,
+        913.8066396604939,
+        173.22683186360973,
+        913.8066396604939,
+        143.05888242210472
+      ]
+    ],
+    [
+      [
+        521.9907407407408,
+        181.6244320987655,
+        521.9907407407408,
+        481.7511931216932,
+        914.1110551697532,
+        481.7511931216932,
+        914.1110551697532,
+        181.6244320987655
+      ]
+    ],
+    [
+      [
+        521.9907407407408,
+        519.0730279247501,
+        521.9907407407408,
+        722.785878600823,
+        913.9835154320988,
+        722.785878600823,
+        913.9835154320988,
+        519.0730279247501
+      ]
+    ],
+    [
+      [
+        521.9907407407408,
+        731.183527042916,
+        521.9907407407408,
+        877.0480893592005,
+        914.6787280092593,
+        877.0480893592005,
+        914.6787280092593,
+        731.183527042916
+      ]
+    ],
+    [
+      [
+        521.9907407407408,
+        885.4457378012934,
+        521.9907407407408,
+        915.6136390358613,
+        911.1108263888889,
+        915.6136390358613,
+        911.1108263888889,
+        885.4457378012934
+      ]
+    ],
+    [
+      [
+        506.6286323302469,
+        988.9315708700765,
+        506.6286323302469,
+        997.775734861846,
+        518.3735505401235,
+        997.775734861846,
+        518.3735505401235,
+        988.9315708700765
+      ]
+    ],
+    [
+      [
+        521.9907407407408,
+        498.6911108171664,
+        521.9907407407408,
+        510.93689006466786,
+        722.0366057098765,
+        510.93689006466786,
+        722.0366057098765,
+        498.6911108171664
+      ]
+    ]
+  ],
+  "area": [
+    3038.7139028308457,
+    72325.64291094612,
+    3599.2679179781317,
+    11487.884414461489,
+    132854.94487330437,
+    72311.59069782739,
+    11820.282228988954,
+    117685.79990087147,
+    79853.9655768001,
+    57279.26138978517,
+    11738.936312219943,
+    103.8739827180688,
+    2449.7175017875193
+  ],
+  "pdf_cells": [
+    [
+      {
+        "bbox": [
+          363.6220875771605,
+          78.52906437389777,
+          297.7717692901234,
+          10.204842151675507
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "H O N I N D U S T R I E S I n c . a n d S U B S I D I A R I E S"
+      }
+    ],
+    [
+      {
+        "bbox": [
+          113.88888888888889,
+          143.05888242210472,
+          392.15737577160496,
+          10.885174603174619
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "In May 1997, the Company registered 400,000 shares of its common "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          162.3416572604351,
+          392.043550154321,
+          10.885174603174619
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "stock under its 1997 Equity Plan for Non-Employee Directors. This "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          181.6244320987655,
+          392.0559672067901,
+          10.885174603174619
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "plan permits the Company to issue to its non-employee directors "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          200.9072069370958,
+          392.0560621141975,
+          10.885174603174733
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "options to purchase shares of Company common stock, restricted "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          220.1899817754262,
+          392.1319405864198,
+          10.885174603174733
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "stock of the Company, and awards of Company stock. The plan also "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          239.4727566137566,
+          392.09404089506165,
+          10.885174603174733
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "permits non-employee directors to elect to receive all or a portion of "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          258.755531452087,
+          392.1447372685185,
+          10.885174603174733
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "their annual retainers and other compensation in the form of shares of "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          278.0383062904174,
+          392.1320354938272,
+          10.885174603174733
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "Company common stock. During 2003, 2002, and 2001, 10,922; "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          297.3210811287478,
+          392.03076929012354,
+          10.885174603174733
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "11,958; and 8,662 shares of Company common stock were issued "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          316.6038559670782,
+          158.01450617283948,
+          10.885174603174733
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "under the plan, respectively."
+      }
+    ],
+    [
+      {
+        "bbox": [
+          170.83333333333334,
+          335.8866308054086,
+          330.65780285493827,
+          10.885174603174733
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "Cash dividends declared and paid per share for each year are:"
+      }
+    ],
+    [
+      {
+        "bbox": [
+          113.88888888888889,
+          362.23354174015276,
+          52.62141203703703,
+          8.852034979424047
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/VTKPQF+Georgia-Italic",
+          "size": 1.0
+        },
+        "text": "(In dollars)"
+      },
+      {
+        "bbox": [
+          315.98382060185185,
+          361.41704879482666,
+          30.424546682098764,
+          9.86463374485595
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/WBUVED+Georgia-Bold",
+          "size": 1.0
+        },
+        "text": "2003"
+      },
+      {
+        "bbox": [
+          396.37589930555555,
+          361.6918644914756,
+          28.630559413580215,
+          9.524425338036508
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "2002 "
+      },
+      {
+        "bbox": [
+          473.7291535493827,
+          361.6918644914756,
+          27.216265046296314,
+          9.524425338036508
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "2001 "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          376.48171663727226,
+          84.84271412037037,
+          9.86463374485595
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "Common shares "
+      },
+      {
+        "bbox": [
+          316.9203036265432,
+          376.48171663727226,
+          29.48357137345681,
+          9.86463374485595
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/WBUVED+Georgia-Bold",
+          "size": 1.0
+        },
+        "text": "$ .52"
+      },
+      {
+        "bbox": [
+          394.78077469135803,
+          376.48171663727226,
+          30.32097106481484,
+          9.86463374485595
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "$ .50 "
+      },
+      {
+        "bbox": [
+          470.7066689814815,
+          376.48171663727226,
+          27.56107947530859,
+          9.86463374485595
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "$ .48"
+      }
+    ],
+    [
+      {
+        "bbox": [
+          113.88888888888889,
+          408.1970726043504,
+          392.0814972993827,
+          10.88510229276892
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "During 2002, shareholders approved the 2002 Members’ Stock "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          427.4798474426808,
+          392.1068375771605,
+          10.88510229276892
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "Purchase Plan. Under the new plan, 800,000 shares of common stock "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          446.7626222810112,
+          392.0685108024692,
+          10.88510229276892
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "were registered for issuance to participating members. Beginning on "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          466.0453971193416,
+          392.00571373456785,
+          10.88510229276892
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "June 30, 2002, rights to purchase stock are granted on a quarterly "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          485.328171957672,
+          392.03086419753083,
+          10.88510229276892
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "basis to all members who have one year of employment eligibility and "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          504.6109467960024,
+          392.1194918981481,
+          10.88510229276892
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "work a minimum of 20 hours a week. The price of the stock purchased "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          523.8937216343327,
+          392.00561882716056,
+          10.885102292768977
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "under the plan is 85% of the closing price on the applicable purchase "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          543.1764964726631,
+          391.96767168209874,
+          10.885102292768977
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "date. No member may purchase stock under the plan in an amount "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          562.4592713109935,
+          389.12003819444453,
+          10.885102292768977
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "which exceeds the lesser of 20% of his/her gross earnings or a maxi-"
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          581.7420461493239,
+          392.0562519290123,
+          10.885102292768977
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "mum fair value of $25,000 in any calendar year. During 2003, 79,237 "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          601.0248209876543,
+          391.94228395061725,
+          10.885102292768977
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "shares of common stock were issued under the plan at an average "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          620.3075958259847,
+          392.05629938271613,
+          10.885102292768977
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "price of $29.25. During 2002, 47,419 shares of common stock were "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          639.5903706643151,
+          392.0435976080247,
+          10.885102292768977
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "issued under the plan at an average price of $22.58. An additional "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          658.8731455026455,
+          392.25856288580246,
+          10.885102292768977
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "673,344 shares were available for issuance under the plan at "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          678.1559203409759,
+          392.1195393518518,
+          10.885102292768977
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "January 3, 2004. This plan replaced the 1994 Members’ Stock Purchase "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          697.4386951793063,
+          389.1201331018518,
+          10.885102292769034
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "Plan. Under this plan, during 2002 and 2001, 43,388 shares at an aver-"
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          716.7214459141682,
+          392.05615702160503,
+          10.885126396237467
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "age price of $23.63 and 85,385 shares at an average price of $20.51 "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          736.0042207524986,
+          139.55189930555557,
+          10.885126396237467
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "were issued, respectively."
+      }
+    ],
+    [
+      {
+        "bbox": [
+          170.83333333333334,
+          755.286995590829,
+          335.0484251543211,
+          10.885126396237467
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "The Company has a shareholders’ rights plan which will "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          774.5697704291593,
+          392.03100655864193,
+          10.885126396237496
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "expire August 20, 2008. The plan becomes operative if certain events "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          793.8525452674897,
+          391.92953472222223,
+          10.885126396237496
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "occur involving the acquisition of 20% or more of the Company’s common "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          813.1353201058201,
+          391.90438425925925,
+          10.885126396237496
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "stock by any person or group in a transaction not approved by the "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          832.4180949441505,
+          392.06900115740734,
+          10.885126396237496
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "Company’s Board of Directors. Upon the occurrence of such an event, "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          851.7008697824809,
+          392.0812600308642,
+          10.885126396237467
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "each right entitles its holder to purchase an amount of common stock of "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          870.9836566725455,
+          391.8534980709877,
+          10.885126396237524
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "the Company with a market value of $400 for $200, unless the Board "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          890.2664315108759,
+          391.75286458333335,
+          10.885126396237524
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "authorizes the rights be redeemed. The rights may be redeemed for $0.01 "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          909.5492087595533,
+          391.8285532407408,
+          10.885123985890658
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "per right at any time before the rights become exercisable. In certain "
+      },
+      {
+        "bbox": [
+          113.88888888888889,
+          928.8319835978837,
+          391.7906535493827,
+          10.885123985890644
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "instances, the right to purchase applies to the capital stock of the acquirer "
+      }
+    ],
+    [
+      {
+        "bbox": [
+          521.9907407407408,
+          143.05888242210472,
+          391.8158989197532,
+          10.885174603174619
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "instead of the common stock of the Company. The Company has reserved "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          162.3416572604351,
+          371.26518672839507,
+          10.885174603174619
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "preferred shares necessary for issuance should the rights be exercised."
+      }
+    ],
+    [
+      {
+        "bbox": [
+          578.9351851851852,
+          181.6244320987655,
+          332.17564120370366,
+          10.885174603174619
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "The Company has entered into change in control employ-"
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          200.9072069370958,
+          392.0052233796297,
+          10.885174603174733
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "ment agreements with corporate officers and certain other key "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          220.1899817754262,
+          392.1203144290124,
+          10.885174603174733
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "employees. According to the agreements, a change in control occurs "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          239.4727566137566,
+          392.05658410493834,
+          10.885174603174733
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "when a third person or entity becomes the beneficial owner of 20% or "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          258.755531452087,
+          392.1200138888888,
+          10.885174603174733
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "more of the Company’s common stock or when more than one-third of "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          278.0383062904174,
+          389.1200856481481,
+          10.885174603174733
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "the Company’s Board of Directors is composed of persons not recom-"
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          297.3210811287478,
+          391.9807056327161,
+          10.885174603174733
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "mended by at least three-fourths of the incumbent Board of Directors. "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          316.6038559670782,
+          392.0563942901234,
+          10.885174603174733
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "Upon a change in control, a key employee is deemed to have a two-year "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          335.8866308054086,
+          392.0816871141975,
+          10.885174603174733
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "employment with the Company, and all his or her benefits are vested "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          355.16940564373897,
+          391.9931543209876,
+          10.885174603174733
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "under Company plans. If, at any time within two years of the change in "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          374.45218048206937,
+          389.09536226851856,
+          10.885174603174733
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "control, his or her position, salary, bonus, place of work, or Company-"
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          393.73495532039976,
+          391.77795177469136,
+          10.885174603174733
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "provided benefits are modified, or employment is terminated by the "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          413.01776631393295,
+          391.90462152777775,
+          10.885102292769034
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "Company for any reason other than cause or by the key employee for good "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          432.30054115226335,
+          391.81608873456787,
+          10.885102292769034
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "reason, as such terms are defined in the agreement, then the key employee "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          451.58331599059375,
+          391.87932870370366,
+          10.885102292769034
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "is entitled to receive a severance payment equal to two times annual salary "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          470.86609082892414,
+          251.94840084876546,
+          10.885102292769034
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "and the average of the prior two years’ bonuses."
+      }
+    ],
+    [
+      {
+        "bbox": [
+          521.9907407407408,
+          519.0730279247501,
+          391.9302148919754,
+          10.885102292768977
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "Under the Company’s 1995 Stock-Based Compensation Plan, as amended "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          538.3558027630805,
+          391.87875925925925,
+          10.885102292768977
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "and restated effective November 10, 2000, the Company may award "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          557.6385776014109,
+          391.992774691358,
+          10.885102292768977
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "options to purchase shares of the Company’s common stock and grant "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          576.9213524397413,
+          391.8926473765432,
+          10.885102292768977
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "other stock awards to executives, managers, and key personnel. The Plan "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          596.2041272780717,
+          391.93049961419763,
+          10.885102292768977
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "is administered by the Human Resources and Compensation Committee "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          615.4869021164021,
+          391.8538460648148,
+          10.885102292768977
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "of the Board of Directors. Restricted stock awarded under the plan is "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          634.7696769547325,
+          391.81580401234567,
+          10.885102292768977
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "expensed ratably over the vesting period of the awards. Stock options "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          654.0524517930629,
+          391.84206172839504,
+          10.885102292768977
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "awarded to employees under the Plan must be at exercise prices equal to "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          673.3352266313933,
+          391.96805131172846,
+          10.885102292768977
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "or exceeding the fair market value of the Company’s common stock on "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          692.6180014697236,
+          391.7651234567902,
+          10.885102292769034
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "the date of grant. Stock options are generally subject to four-year cliff "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          711.900776308054,
+          370.19034452160486,
+          10.885102292768977
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "vesting and must be exercised within 10 years from the date of grant."
+      }
+    ],
+    [
+      {
+        "bbox": [
+          578.9351851851852,
+          731.183527042916,
+          335.03558101851854,
+          10.885126396237467
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "The weighted-average fair value of options granted during "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          750.4663018812464,
+          391.96699151234566,
+          10.885126396237467
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "2003, 2002, and 2001, estimated on the date of grant using the "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          769.7490767195767,
+          392.68798726851855,
+          10.885126396237496
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "Black-Scholes option-pricing model, was $10.74, $11.74, and $9.70, "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          789.0318515579071,
+          392.25846797839506,
+          10.885126396237496
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "respectively. The fair value of 2003, 2002, and 2001 options granted "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          808.3146263962375,
+          392.0193171296297,
+          10.885126396237496
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "is estimated on the date of grant using the following assumptions: "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          827.5974012345679,
+          392.06914351851844,
+          10.885126396237496
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "dividend yield of 1.2% to 2.1%, expected volatility of 34.9% to 38.4%, "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          846.8801760728983,
+          392.11982407407413,
+          10.885126396237496
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "risk-free interest rate of 4.2% to 5.4%, and an expected life of 10 to 12 "
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          866.1629509112287,
+          173.8449035493827,
+          10.88513844797177
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "years, depending on grant date."
+      }
+    ],
+    [
+      {
+        "bbox": [
+          578.9351851851852,
+          885.4457378012934,
+          332.17564120370366,
+          10.885126396237524
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "The status of the Company’s stock option plans is summa-"
+      },
+      {
+        "bbox": [
+          521.9907407407408,
+          904.7285150499706,
+          150.81399189814806,
+          10.885123985890658
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "rized in the following table:"
+      }
+    ],
+    [
+      {
+        "bbox": [
+          506.6286323302469,
+          988.9315708700765,
+          11.744918209876573,
+          8.844163991769545
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/YROHGZ+Georgia",
+          "size": 1.0
+        },
+        "text": "50"
+      }
+    ],
+    [
+      {
+        "bbox": [
+          521.9907407407408,
+          498.6911108171664,
+          200.04586496913578,
+          12.245779247501446
+        ],
+        "font": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "name": "/WBUVED+Georgia-Bold",
+          "size": 1.0
+        },
+        "text": "Stock-Based Compensation"
+      }
+    ]
+  ],
+  "metadata": {
+    "coco_height": 1025,
+    "coco_width": 1025,
+    "collection": "ann_reports_00_04_fancy",
+    "doc_category": "financial_reports",
+    "image_id": 10,
+    "num_pages": 64,
+    "original_filename": "NYSE_HNI_2003.pdf",
+    "original_height": 850.5,
+    "original_width": 648.0,
+    "page_hash": "a95cc9540d8364615276380807d1e2deaaabba5bfded308d16cdb9f597705547",
+    "page_no": 49
+  },
+  "modalities": [
+    "layout"
+  ]
+}

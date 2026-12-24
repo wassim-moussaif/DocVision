@@ -1,0 +1,80 @@
+{
+  "source_filename": "mixed_05_all_categories.pdf",
+  "total_pages": 6,
+  "num_documents": 5,
+  "documents": [
+    {
+      "doc_id": "mixed_05_all_categories_doc_01",
+      "category": "invoice",
+      "page_numbers": [
+        1,
+        2
+      ],
+      "source_file": "invoice_en_03.pdf",
+      "language": "en",
+      "is_digital": true,
+      "expected_boundary_before": false,
+      "expected_boundary_reasons": []
+    },
+    {
+      "doc_id": "mixed_05_all_categories_doc_02",
+      "category": "report",
+      "page_numbers": [
+        3
+      ],
+      "source_file": "report_en_02.pdf",
+      "language": "en",
+      "is_digital": true,
+      "expected_boundary_before": true,
+      "expected_boundary_reasons": [
+        "category_change",
+        "page_reset"
+      ]
+    },
+    {
+      "doc_id": "mixed_05_all_categories_doc_03",
+      "category": "form",
+      "page_numbers": [
+        4
+      ],
+      "source_file": "rvlcdip_05.png",
+      "language": "en",
+      "is_digital": false,
+      "expected_boundary_before": true,
+      "expected_boundary_reasons": [
+        "category_change",
+        "layout_change"
+      ]
+    },
+    {
+      "doc_id": "mixed_05_all_categories_doc_04",
+      "category": "receipt",
+      "page_numbers": [
+        5
+      ],
+      "source_file": "sroie_03.png",
+      "language": "en",
+      "is_digital": false,
+      "expected_boundary_before": true,
+      "expected_boundary_reasons": [
+        "category_change",
+        "layout_change"
+      ]
+    },
+    {
+      "doc_id": "mixed_05_all_categories_doc_05",
+      "category": "unknown",
+      "page_numbers": [
+        6
+      ],
+      "source_file": "rvlcdip_10.png",
+      "language": "en",
+      "is_digital": false,
+      "expected_boundary_before": true,
+      "expected_boundary_reasons": [
+        "category_change",
+        "layout_change"
+      ]
+    }
+  ]
+}
