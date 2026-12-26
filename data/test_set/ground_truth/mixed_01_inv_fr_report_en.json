@@ -1,0 +1,36 @@
+{
+  "source_filename": "mixed_01_inv_fr_report_en.pdf",
+  "total_pages": 3,
+  "num_documents": 2,
+  "documents": [
+    {
+      "doc_id": "mixed_01_inv_fr_report_en_doc_01",
+      "category": "invoice",
+      "page_numbers": [
+        1,
+        2
+      ],
+      "source_file": "invoice_fr_01.pdf",
+      "language": "fr",
+      "is_digital": true,
+      "expected_boundary_before": false,
+      "expected_boundary_reasons": []
+    },
+    {
+      "doc_id": "mixed_01_inv_fr_report_en_doc_02",
+      "category": "report",
+      "page_numbers": [
+        3
+      ],
+      "source_file": "report_en_01.pdf",
+      "language": "en",
+      "is_digital": true,
+      "expected_boundary_before": true,
+      "expected_boundary_reasons": [
+        "category_change",
+        "language_change",
+        "page_reset"
+      ]
+    }
+  ]
+}

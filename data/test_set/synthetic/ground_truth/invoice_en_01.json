@@ -1,0 +1,96 @@
+{
+  "source_filename": "invoice_en_01.pdf",
+  "language": "en",
+  "category": "invoice",
+  "page_numbers": [
+    1,
+    2
+  ],
+  "is_digital": true,
+  "has_table": true,
+  "has_figure": false,
+  "extracted_fields": {
+    "doc_type": "invoice",
+    "invoice_number": "INV-2026-6574",
+    "issue_date": "2026-02-25",
+    "vendor_name": "Edwards, Williams and Hart",
+    "currency": "USD",
+    "subtotal": 7248.84,
+    "tax_amount": 724.88,
+    "total_amount": 7973.72,
+    "line_items": [
+      {
+        "description": "Morph 24/7 synergies",
+        "quantity": 3.0,
+        "unit_price": 91.08,
+        "line_total": 273.24
+      },
+      {
+        "description": "Transform bricks-and-clicks vortals",
+        "quantity": 3.0,
+        "unit_price": 68.44,
+        "line_total": 205.32
+      },
+      {
+        "description": "Maximize killer supply-chains",
+        "quantity": 4.0,
+        "unit_price": 66.1,
+        "line_total": 264.4
+      },
+      {
+        "description": "Unleash robust markets",
+        "quantity": 3.0,
+        "unit_price": 281.58,
+        "line_total": 844.74
+      },
+      {
+        "description": "Deliver granular experiences",
+        "quantity": 1.0,
+        "unit_price": 335.14,
+        "line_total": 335.14
+      },
+      {
+        "description": "Envisioneer scalable roi",
+        "quantity": 5.0,
+        "unit_price": 78.05,
+        "line_total": 390.25
+      },
+      {
+        "description": "E-enable magnetic platforms",
+        "quantity": 4.0,
+        "unit_price": 58.49,
+        "line_total": 233.96
+      },
+      {
+        "description": "Target b2c infrastructures",
+        "quantity": 3.0,
+        "unit_price": 377.5,
+        "line_total": 1132.5
+      },
+      {
+        "description": "Visualize 24/365 interfaces",
+        "quantity": 5.0,
+        "unit_price": 401.32,
+        "line_total": 2006.6
+      },
+      {
+        "description": "Transform b2c roi",
+        "quantity": 3.0,
+        "unit_price": 270.37,
+        "line_total": 811.11
+      },
+      {
+        "description": "Engineer mission-critical infrastructures",
+        "quantity": 1.0,
+        "unit_price": 44.48,
+        "line_total": 44.48
+      },
+      {
+        "description": "Orchestrate efficient experiences",
+        "quantity": 2.0,
+        "unit_price": 353.55,
+        "line_total": 707.1
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "source_filename": "invoice_fr_03.pdf",
+  "language": "fr",
+  "category": "invoice",
+  "page_numbers": [
+    1,
+    2
+  ],
+  "is_digital": true,
+  "has_table": true,
+  "has_figure": false,
+  "extracted_fields": {
+    "doc_type": "invoice",
+    "invoice_number": "FAC-2026-2489",
+    "issue_date": "2025-12-23",
+    "vendor_name": "Barbe",
+    "currency": "EUR",
+    "subtotal": 9156.49,
+    "tax_amount": 1831.3,
+    "total_amount": 10987.79,
+    "line_items": [
+      {
+        "description": "Grow proactive web services",
+        "quantity": 1.0,
+        "unit_price": 390.97,
+        "line_total": 390.97
+      },
+      {
+        "description": "Harness collaborative networks",
+        "quantity": 2.0,
+        "unit_price": 291.66,
+        "line_total": 583.32
+      },
+      {
+        "description": "Deliver efficient initiatives",
+        "quantity": 4.0,
+        "unit_price": 278.47,
+        "line_total": 1113.88
+      },
+      {
+        "description": "Morph viral markets",
+        "quantity": 4.0,
+        "unit_price": 187.19,
+        "line_total": 748.76
+      },
+      {
+        "description": "Expedite turn-key systems",
+        "quantity": 4.0,
+        "unit_price": 249.87,
+        "line_total": 999.48
+      },
+      {
+        "description": "Integrate real-time niches",
+        "quantity": 5.0,
+        "unit_price": 390.83,
+        "line_total": 1954.15
+      },
+      {
+        "description": "Morph wireless roi",
+        "quantity": 1.0,
+        "unit_price": 314.12,
+        "line_total": 314.12
+      },
+      {
+        "description": "Extend world-class synergies",
+        "quantity": 1.0,
+        "unit_price": 314.73,
+        "line_total": 314.73
+      },
+      {
+        "description": "Deliver holistic paradigms",
+        "quantity": 5.0,
+        "unit_price": 344.12,
+        "line_total": 1720.6
+      },
+      {
+        "description": "Re-contextualize virtual markets",
+        "quantity": 3.0,
+        "unit_price": 72.41,
+        "line_total": 217.23
+      },
+      {
+        "description": "Maximize best-of-breed paradigms",
+        "quantity": 4.0,
+        "unit_price": 92.22,
+        "line_total": 368.88
+      },
+      {
+        "description": "Grow user-centric bandwidth",
+        "quantity": 1.0,
+        "unit_price": 430.37,
+        "line_total": 430.37
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "source_filename": "invoice_fr_02.pdf",
+  "language": "fr",
+  "category": "invoice",
+  "page_numbers": [
+    1,
+    2
+  ],
+  "is_digital": true,
+  "has_table": true,
+  "has_figure": false,
+  "extracted_fields": {
+    "doc_type": "invoice",
+    "invoice_number": "FAC-2026-2307",
+    "issue_date": "2026-06-17",
+    "vendor_name": "Da Silva",
+    "currency": "EUR",
+    "subtotal": 6352.8,
+    "tax_amount": 1270.56,
+    "total_amount": 7623.36,
+    "line_items": [
+      {
+        "description": "Evolve frictionless interfaces",
+        "quantity": 2.0,
+        "unit_price": 393.26,
+        "line_total": 786.52
+      },
+      {
+        "description": "Evolve transparent models",
+        "quantity": 4.0,
+        "unit_price": 143.14,
+        "line_total": 572.56
+      },
+      {
+        "description": "Benchmark web-enabled bandwidth",
+        "quantity": 3.0,
+        "unit_price": 94.13,
+        "line_total": 282.39
+      },
+      {
+        "description": "Innovate global e-services",
+        "quantity": 3.0,
+        "unit_price": 114.04,
+        "line_total": 342.12
+      },
+      {
+        "description": "Deploy robust bandwidth",
+        "quantity": 3.0,
+        "unit_price": 323.27,
+        "line_total": 969.81
+      },
+      {
+        "description": "Embrace web-enabled mindshare",
+        "quantity": 1.0,
+        "unit_price": 283.88,
+        "line_total": 283.88
+      },
+      {
+        "description": "Morph web-enabled portals",
+        "quantity": 2.0,
+        "unit_price": 252.01,
+        "line_total": 504.02
+      },
+      {
+        "description": "Integrate wireless methodologies",
+        "quantity": 2.0,
+        "unit_price": 94.45,
+        "line_total": 188.9
+      },
+      {
+        "description": "Evolve cross-media e-tailers",
+        "quantity": 4.0,
+        "unit_price": 139.73,
+        "line_total": 558.92
+      },
+      {
+        "description": "Re-intermediate web-enabled experiences",
+        "quantity": 5.0,
+        "unit_price": 118.34,
+        "line_total": 591.7
+      },
+      {
+        "description": "Expedite transparent infrastructures",
+        "quantity": 3.0,
+        "unit_price": 383.21,
+        "line_total": 1149.63
+      },
+      {
+        "description": "Grow user-centric metrics",
+        "quantity": 1.0,
+        "unit_price": 122.35,
+        "line_total": 122.35
+      }
+    ]
+  }
+}

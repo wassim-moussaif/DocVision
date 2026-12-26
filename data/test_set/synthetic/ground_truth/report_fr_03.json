@@ -1,0 +1,21 @@
+{
+  "source_filename": "report_fr_03.pdf",
+  "language": "fr",
+  "category": "report",
+  "page_numbers": [
+    1
+  ],
+  "is_digital": true,
+  "has_table": true,
+  "has_figure": true,
+  "extracted_fields": {
+    "doc_type": "report",
+    "title": "Rapport Annuel de Performance 2026 (#3)",
+    "authors": "Adrien Gaillard du Henry",
+    "date": "2026-03-06",
+    "section_headings": [
+      "1. Résumé",
+      "2. Indicateurs Trimestriels"
+    ]
+  }
+}

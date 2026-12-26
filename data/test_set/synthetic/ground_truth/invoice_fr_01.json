@@ -1,0 +1,96 @@
+{
+  "source_filename": "invoice_fr_01.pdf",
+  "language": "fr",
+  "category": "invoice",
+  "page_numbers": [
+    1,
+    2
+  ],
+  "is_digital": true,
+  "has_table": true,
+  "has_figure": false,
+  "extracted_fields": {
+    "doc_type": "invoice",
+    "invoice_number": "FAC-2026-2824",
+    "issue_date": "2026-02-16",
+    "vendor_name": "Lambert Durand S.A.",
+    "currency": "EUR",
+    "subtotal": 6535.21,
+    "tax_amount": 1307.04,
+    "total_amount": 7842.25,
+    "line_items": [
+      {
+        "description": "Incentivize strategic e-markets",
+        "quantity": 1.0,
+        "unit_price": 340.16,
+        "line_total": 340.16
+      },
+      {
+        "description": "Synthesize global networks",
+        "quantity": 2.0,
+        "unit_price": 119.86,
+        "line_total": 239.72
+      },
+      {
+        "description": "Enable e-business applications",
+        "quantity": 1.0,
+        "unit_price": 312.6,
+        "line_total": 312.6
+      },
+      {
+        "description": "Envisioneer user-centric platforms",
+        "quantity": 5.0,
+        "unit_price": 61.95,
+        "line_total": 309.75
+      },
+      {
+        "description": "Empower rich architectures",
+        "quantity": 4.0,
+        "unit_price": 38.51,
+        "line_total": 154.04
+      },
+      {
+        "description": "Whiteboard one-to-one functionalities",
+        "quantity": 1.0,
+        "unit_price": 117.92,
+        "line_total": 117.92
+      },
+      {
+        "description": "Cultivate front-end technologies",
+        "quantity": 5.0,
+        "unit_price": 280.86,
+        "line_total": 1404.3
+      },
+      {
+        "description": "Disintermediate plug-and-play communities",
+        "quantity": 5.0,
+        "unit_price": 109.51,
+        "line_total": 547.55
+      },
+      {
+        "description": "Brand seamless infrastructures",
+        "quantity": 5.0,
+        "unit_price": 203.3,
+        "line_total": 1016.5
+      },
+      {
+        "description": "Incentivize world-class solutions",
+        "quantity": 4.0,
+        "unit_price": 275.44,
+        "line_total": 1101.76
+      },
+      {
+        "description": "Incubate compelling e-tailers",
+        "quantity": 1.0,
+        "unit_price": 347.49,
+        "line_total": 347.49
+      },
+      {
+        "description": "Expedite bleeding-edge paradigms",
+        "quantity": 2.0,
+        "unit_price": 321.71,
+        "line_total": 643.42
+      }
+    ]
+  }
+}

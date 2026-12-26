@@ -1,0 +1,21 @@
+{
+  "source_filename": "report_en_02.pdf",
+  "language": "en",
+  "category": "report",
+  "page_numbers": [
+    1
+  ],
+  "is_digital": true,
+  "has_table": true,
+  "has_figure": true,
+  "extracted_fields": {
+    "doc_type": "report",
+    "title": "Annual Performance Report 2026 (#2)",
+    "authors": "Adam Washington",
+    "date": "2026-11-22",
+    "section_headings": [
+      "1. Summary",
+      "2. Quarterly Metrics"
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "rvlcdip_01.png": {
+    "original_file": "invoice/2001205675.tif",
+    "raw_rvlcdip_class": "invoice",
+    "category": "invoice",
+    "page_number": 1,
+    "width": 777,
+    "height": 1000
+  },
+  "rvlcdip_02.png": {
+    "original_file": "invoice/89001492.tif",
+    "raw_rvlcdip_class": "invoice",
+    "category": "invoice",
+    "page_number": 1,
+    "width": 754,
+    "height": 1000
+  },
+  "rvlcdip_03.png": {
+    "original_file": "invoice/0001233724.tif",
+    "raw_rvlcdip_class": "invoice",
+    "category": "invoice",
+    "page_number": 1,
+    "width": 762,
+    "height": 1000
+  },
+  "rvlcdip_04.png": {
+    "original_file": "form/524187931+-8005.tif",
+    "raw_rvlcdip_class": "form",
+    "category": "form",
+    "page_number": 1,
+    "width": 754,
+    "height": 1000
+  },
+  "rvlcdip_05.png": {
+    "original_file": "form/2026342910.tif",
+    "raw_rvlcdip_class": "form",
+    "category": "form",
+    "page_number": 1,
+    "width": 778,
+    "height": 1000
+  },
+  "rvlcdip_06.png": {
+    "original_file": "form/1001867311_1001867312.tif",
+    "raw_rvlcdip_class": "form",
+    "category": "form",
+    "page_number": 1,
+    "width": 777,
+    "height": 1000
+  },
+  "rvlcdip_07.png": {
+    "original_file": "budget/0000414820.tif",
+    "raw_rvlcdip_class": "budget",
+    "category": "unknown",
+    "page_number": 1,
+    "width": 771,
+    "height": 1000
+  },
+  "rvlcdip_08.png": {
+    "original_file": "budget/2044866260.tif",
+    "raw_rvlcdip_class": "budget",
+    "category": "unknown",
+    "page_number": 1,
+    "width": 785,
+    "height": 1000
+  },
+  "rvlcdip_09.png": {
+    "original_file": "budget/ton01702.76_ton01702.78.tif",
+    "raw_rvlcdip_class": "budget",
+    "category": "unknown",
+    "page_number": 1,
+    "width": 778,
+    "height": 1000
+  },
+  "rvlcdip_10.png": {
+    "original_file": "file_folder/0012943712.tif",
+    "raw_rvlcdip_class": "file_folder",
+    "category": "unknown",
+    "page_number": 1,
+    "width": 762,
+    "height": 1000
+  },
+  "rvlcdip_11.png": {
+    "original_file": "file_folder/87064887.tif",
+    "raw_rvlcdip_class": "file_folder",
+    "category": "unknown",
+    "page_number": 1,
+    "width": 778,
+    "height": 1000
+  },
+  "rvlcdip_12.png": {
+    "original_file": "file_folder/2501423947.tif",
+    "raw_rvlcdip_class": "file_folder",
+    "category": "unknown",
+    "page_number": 1,
+    "width": 714,
+    "height": 1000
+  },
+  "rvlcdip_13.png": {
+    "original_file": "scientific_report/2505161175.tif",
+    "raw_rvlcdip_class": "scientific_report",
+    "category": "report",
+    "page_number": 1,
+    "width": 754,
+    "height": 1000
+  },
+  "rvlcdip_14.png": {
+    "original_file": "scientific_report/87430895.tif",
+    "raw_rvlcdip_class": "scientific_report",
+    "category": "report",
+    "page_number": 1,
+    "width": 778,
+    "height": 1000
+  },
+  "rvlcdip_15.png": {
+    "original_file": "scientific_report/2028885112-a_2028885113.tif",
+    "raw_rvlcdip_class": "scientific_report",
+    "category": "report",
+    "page_number": 1,
+    "width": 777,
+    "height": 1000
+  }
+}

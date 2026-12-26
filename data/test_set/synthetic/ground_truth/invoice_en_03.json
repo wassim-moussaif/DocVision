@@ -1,0 +1,96 @@
+{
+  "source_filename": "invoice_en_03.pdf",
+  "language": "en",
+  "category": "invoice",
+  "page_numbers": [
+    1,
+    2
+  ],
+  "is_digital": true,
+  "has_table": true,
+  "has_figure": false,
+  "extracted_fields": {
+    "doc_type": "invoice",
+    "invoice_number": "INV-2026-5315",
+    "issue_date": "2026-06-16",
+    "vendor_name": "Mitchell Inc",
+    "currency": "USD",
+    "subtotal": 12587.16,
+    "tax_amount": 1258.72,
+    "total_amount": 13845.88,
+    "line_items": [
+      {
+        "description": "Facilitate plug-and-play paradigms",
+        "quantity": 5.0,
+        "unit_price": 348.83,
+        "line_total": 1744.15
+      },
+      {
+        "description": "Drive killer portals",
+        "quantity": 5.0,
+        "unit_price": 412.87,
+        "line_total": 2064.35
+      },
+      {
+        "description": "Orchestrate compelling functionalities",
+        "quantity": 3.0,
+        "unit_price": 382.71,
+        "line_total": 1148.13
+      },
+      {
+        "description": "Visualize extensible models",
+        "quantity": 5.0,
+        "unit_price": 283.81,
+        "line_total": 1419.05
+      },
+      {
+        "description": "Strategize 24/365 schemas",
+        "quantity": 2.0,
+        "unit_price": 183.91,
+        "line_total": 367.82
+      },
+      {
+        "description": "Integrate efficient e-business",
+        "quantity": 2.0,
+        "unit_price": 254.24,
+        "line_total": 508.48
+      },
+      {
+        "description": "Reinvent distributed eyeballs",
+        "quantity": 5.0,
+        "unit_price": 415.36,
+        "line_total": 2076.8
+      },
+      {
+        "description": "Repurpose collaborative schemas",
+        "quantity": 5.0,
+        "unit_price": 162.77,
+        "line_total": 813.85
+      },
+      {
+        "description": "Streamline rich solutions",
+        "quantity": 1.0,
+        "unit_price": 72.54,
+        "line_total": 72.54
+      },
+      {
+        "description": "Repurpose e-business synergies",
+        "quantity": 3.0,
+        "unit_price": 398.46,
+        "line_total": 1195.38
+      },
+      {
+        "description": "Enable 24/7 experiences",
+        "quantity": 3.0,
+        "unit_price": 126.77,
+        "line_total": 380.31
+      },
+      {
+        "description": "Streamline scalable convergence",
+        "quantity": 2.0,
+        "unit_price": 398.15,
+        "line_total": 796.3
+      }
+    ]
+  }
+}
