@@ -1,5 +1,7 @@
 cat << 'EOF' > .gitignore
 # Python & virtual environments
+# Testing cache
+.pytest_cache/
 __pycache__/
 *.py[cod]
 .venv/
